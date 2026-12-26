@@ -59,10 +59,7 @@ export default withMermaid(
           {
             text: '使用指南',
             items: [
-              { text: '快速开始', link: '/guide/' },
-              { text: '写作指南', link: '/guide/writing' },
-              { text: '图表与公式', link: '/guide/diagrams' },
-              { text: '部署与维护', link: '/guide/deploy' }
+              { text: '快速开始', link: '/guide/' }
             ]
           }
         ],

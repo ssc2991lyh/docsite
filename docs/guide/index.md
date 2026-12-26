@@ -15,10 +15,7 @@
     │   ├── logo.svg
     │   └── favicon.svg
     ├── guide/             # 「指南」分区
-    │   ├── index.md       #   → /guide/
-    │   ├── writing.md     #   → /guide/writing
-    │   ├── diagrams.md    #   → /guide/diagrams
-    │   └── deploy.md      #   → /guide/deploy
+    │   └── index.md       #   → /guide/
     ├── notes/             # 「笔记」分区
     │   └── index.md
     └── .vitepress/
@@ -39,7 +36,7 @@
 
 服务由 systemd 托管，常驻在 **`http://192.168.10.107:5173`**，开机自启、崩了自动拉起。同局域网的手机、平板直接打开就能看。
 
-日常只管写 `.md` 然后保存，热更新会自己把页面刷出来。服务怎么管、怎么改端口，见[部署与维护](/guide/deploy)。
+日常只管写 `.md` 然后保存，热更新会自己把页面刷出来。
 
 ## 加一个新页面
 

@@ -13,8 +13,8 @@ hero:
       text: 快速开始
       link: /guide/
     - theme: alt
-      text: 写作指南
-      link: /guide/writing
+      text: 笔记
+      link: /notes/
 
 features:
   - icon: ✍️
